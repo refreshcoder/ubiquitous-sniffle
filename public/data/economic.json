@@ -11,10 +11,10 @@
   {
     "id": "CN_PMI",
     "name": "China Manufacturing PMI",
-    "value": 49.3,
-    "previous": 50.1,
+    "value": 49.4,
+    "previous": 49.3,
     "unit": "Index",
-    "date": "2026年10月份",
-    "trend": "down"
+    "date": "2026年11月份",
+    "trend": "up"
   }
 ]
